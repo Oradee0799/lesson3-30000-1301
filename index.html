@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>บทเรียนสารสังเคราะห์และผลิตภัณฑ์</title>
-<meta name="claude:search" content="บทเรียนช่วยสอนบนมือถือ หน่วยที่ 3 สารสังเคราะห์และผลิตภัณฑ์ มี 7 บทเรื่องพอลิเมอร์ พลาสติก ยาง เส้นใย และขยะพลาสติก เรียนทีละหน้าจอคู่กับหนังสือ ทดลองต่อมอนอเมอร์ เพิ่มความร้อน ดึงยาง เล่นเกมแยกกลุ่ม เขียนแบบฝึกหัดในหนังสือ และทำแบบประเมิน 15 ข้อพร้อมเฉลย หน้าแรกเป็นสายโซ่ลูกปัดบนพื้นเขียวเข้ม Self-study polymer e-learning lesson, CAI.">
+<meta name="claude:search" content="บทเรียนช่วยสอนบนมือถือ หน่วยที่ 3 สารสังเคราะห์และผลิตภัณฑ์ มี 7 บทเรื่องพอลิเมอร์ พลาสติก ยาง เส้นใย และขยะพลาสติก เรียนทีละหน้าจอคู่กับหนังสือ ทดลองต่อมอนอเมอร์ เพิ่มความร้อน ดึงยาง เล่นเกมแยกกลุ่ม เขียนแบบฝึกหัดในหนังสือ และทำแบบประเมิน 15 ข้อพร้อมเฉลย ล้างข้อมูลเพื่อเริ่มใหม่ได้ หน้าแรกเป็นสายโซ่ลูกปัดบนพื้นเขียวเข้ม Self-study polymer e-learning lesson, CAI.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Kanit:wght@500;600&family=Sarabun:wght@400;700&display=swap">
 <style>
@@ -41,7 +41,7 @@ main{flex:1}
 .chain a{position:relative;display:flex;gap:18px;align-items:center;padding:8px 0;color:#f7f5ee;text-decoration:none;min-height:72px}.bead{flex:none;width:56px;height:56px;border-radius:50%;background:#12343b;border:4px solid #7fb5b1;display:grid;place-items:center;font:600 1.3rem Kanit,Tahoma,sans-serif}.ok .bead{background:#f2b544;border-color:#f2b544;color:#12343b}.chain b{font:500 1.18rem/1.35 Kanit,Tahoma,sans-serif;display:block}.chain small{font-size:0.882rem;color:#b9d3cf}
 section.b{padding:26px 0;border-bottom:1px solid var(--line)}.card{background:var(--card);border-radius:18px;padding:18px 20px;margin:0 0 14px}.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:14px;margin-bottom:14px}.two .card{margin:0}.t{background:var(--soft)}.a{background:var(--asoft)}
 .act{background:var(--soft);border-radius:22px;padding:20px;margin:6px 0}.act svg{width:100%;height:auto;display:block;background:var(--card);border-radius:14px}
-.row{display:flex;flex-wrap:wrap;gap:10px;margin:12px 0}.row button{flex:1 1 88px;padding-inline:10px}section a{color:var(--teal);font-weight:700;display:inline-block;padding:6px 0}.sel{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.row{display:flex;flex-wrap:wrap;gap:10px;margin:12px 0}.row button{flex:1 1 88px;padding-inline:10px}section a{color:var(--teal);font-weight:700;display:inline-block;padding:6px 0}.warn{border-color:var(--cor);color:var(--cor)}.warn.go{background:var(--cor);color:var(--on)}.sel{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 .opt{display:grid;gap:10px;margin:10px 0}.opt button{text-align:left;font-family:Sarabun,Tahoma,sans-serif;font-weight:400;display:flex;gap:10px}.opt button b{flex:none}.yes,.yes:disabled{border-color:var(--good);background:var(--soft);opacity:1}.no,.no:disabled{border-color:var(--cor);opacity:1}
 .fb{min-height:28px;margin:8px 0 0}.g{color:var(--good);font-weight:700}.r{color:var(--cor);font-weight:700}.mut{color:var(--mut);font-size:0.882rem}.big{font:600 1.55rem/1.4 Kanit,Tahoma,sans-serif;text-align:center;margin:12px 0}
 .codes{display:grid;grid-template-columns:repeat(auto-fit,minmax(64px,1fr));gap:8px;margin-bottom:12px}.codes button{padding:4px;font-size:1.294rem}
@@ -130,7 +130,8 @@ const last=()=>st.post[st.post.length-1],best=()=>Math.max(...st.post.map(x=>x.s
 function home(){
  const it=(h,n,b,s,ok)=>`<li class="${ok?'ok':''}"><a href="#${h}"><span class="bead">${n}</span><span><b>${b}</b><small>${s}</small></span></a></li>`;
  return `<div class="hero"><div class="w"><h1>สารสังเคราะห์และผลิตภัณฑ์</h1><p style="margin-top:12px">เรียนจบหนึ่งบท เท่ากับต่อมอนอเมอร์หนึ่งเม็ด ต่อครบแล้วได้พอลิเมอร์ของคุณ เรียนบทไหนก่อนก็ได้</p><p><b>เตรียมหนังสือเรียนกับปากกาไว้ข้างมือถือ</b> บทเรียนจะบอกว่าให้เขียนที่หน้าไหน ข้อไหน</p><ul class="chain">${it('pre','?','แบบทดสอบก่อนเรียน',st.pre?`ได้ ${st.pre.s}/15`:'15 ข้อ ข้ามได้',st.pre)}${L.map((l,i)=>it('l'+(i+1),i+1,l.t,st.done[i+1]?'เรียนจบแล้ว':l.s,st.done[i+1])).join('')}${it('test','✓','แบบประเมินผลหน่วยที่ 3',st.post.length?`คะแนนดีที่สุด ${best()}/15`:'15 ข้อ พร้อมเฉลยละเอียด',st.post.length&&best()>=9)}</ul></div></div>
- <section class="b"><div class="w"><h2>ข้อมูลผู้เรียน</h2><p>ใช้แสดงในบัตรสรุปผลเท่านั้น</p><div class="two"><label for="nm">ชื่อ-นามสกุล<input id="nm" data-st="name" autocomplete="name" value="${esc(st.name)}"></label><label for="rm">ชั้น/ห้อง<input id="rm" data-st="room" value="${esc(st.room)}"></label></div>${st.post.length?'<a href="#result">ดูบัตรสรุปผล</a>':''}</div></section>`}
+ <section class="b"><div class="w"><h2>ข้อมูลผู้เรียน</h2><p>ใช้แสดงในบัตรสรุปผลเท่านั้น</p><div class="two"><label for="nm">ชื่อ-นามสกุล<input id="nm" data-st="name" autocomplete="name" value="${esc(st.name)}"></label><label for="rm">ชั้น/ห้อง<input id="rm" data-st="room" value="${esc(st.room)}"></label></div>${st.post.length?'<a href="#result">ดูบัตรสรุปผล</a>':''}</div></section>
+ <section class="b"><div class="w"><h2>เริ่มเรียนใหม่ทั้งหมด</h2><p>ความคืบหน้าเก็บไว้ในเครื่องนี้ ปิดหน้าหรือกดออกโดยไม่ตั้งใจ ข้อมูลก็ยังอยู่ ถ้าอยากเริ่มใหม่ตั้งแต่ต้น ให้กดปุ่มนี้</p><div id="rst" aria-live="polite"><button class="warn" data-rst="ask">ล้างข้อมูล</button></div></div></section>`}
 const sp=h=>(h||'').split(/(?=<h2>)/).filter(Boolean);
 const bkAll=()=>L.reduce((a,l)=>a+l.op.length,1),bkN=()=>Object.values(st.bk).filter(Boolean).length;
 const pgOf=(l,i)=>l.pg==='74–75'?(i?75:74):l.pg;
@@ -190,6 +191,7 @@ $('#app').addEventListener('change',e=>{if(e.target.id!='rt')return;const el=e.t
  const f=()=>{if(m.s!==s||!el.isConnected)return;s.t=calm||s.t<2?0:s.t*.82;el.value=s.t;$('#rs').innerHTML=rubSvg();if(s.t)requestAnimationFrame(f)};f()});
 document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b||b.disabled)return;const d=b.dataset,s=m.s;
  if(d.go)go(d.go);
+ else if(d.rst){const e=$('#rst');if(d.rst=='ask')e.innerHTML='<p><b>ลบทุกอย่างในเครื่องนี้ใช่ไหม</b></p><p>บทที่เรียนจบ ปุ่มเขียนในหนังสือ คะแนนก่อนเรียนและแบบประเมิน รวมทั้งชื่อ จะหายทั้งหมดและกู้คืนไม่ได้ ถ้าต้องส่งผลให้ครู ให้แคปบัตรสรุปผลก่อน</p><div class="row"><button class="warn go" data-rst="yes">ลบและเริ่มใหม่</button><button data-rst="no">ยกเลิก</button></div>';else if(d.rst=='no')e.innerHTML='<button class="warn" data-rst="ask">ล้างข้อมูล</button>';else{st=fill({});save();route();$('#rst').innerHTML='<p class="g">ล้างข้อมูลแล้ว เริ่มเรียนใหม่ได้เลย</p>'}}
  else if(d.step)step(+d.step);
  else if(d.bk){st.bk[d.bk]=st.bk[d.bk]?0:1;save();syncBk()}
  else if(d.ck){const [i,j]=d.ck.split(',').map(Number);if(L[m.n-1].ck[i][2]===j){st.ck[m.n+'-'+i]=1;save()}else(m.ck[i]??=[]).push(j);drawCk(m.n)}
